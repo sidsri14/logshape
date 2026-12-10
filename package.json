@@ -1,0 +1,32 @@
+{
+  "name": "logshape",
+  "version": "0.1.0",
+  "description": "Infer a schema from NDJSON records and detect schema drift between two samples",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "logshape": "bin/logshape.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "ndjson",
+    "schema",
+    "data-pipeline",
+    "drift",
+    "observability",
+    "types"
+  ],
+  "license": "MIT",
+  "author": "Siddharth Srivastava"
+}

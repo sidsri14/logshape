@@ -1,0 +1,2 @@
+﻿{"request_id":"r3","user":{"email":"g@h.i","id":3},"latency_ms":"45","ok":true,"region":"eu"}
+{"request_id":"r4","user":{"email":"j@k.l","id":4},"latency_ms":51,"ok":true,"region":"us"}
